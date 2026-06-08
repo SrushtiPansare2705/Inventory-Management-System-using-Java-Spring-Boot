@@ -190,13 +190,7 @@ UptimeRobot is configured to ping the application endpoint to prevent sleep mode
 
 ## 👩‍💻 Author
 
-Samruddhi Pansare
-
-## 🔗 Connect with Me
-
-💼 LinkedIn: [https://www.linkedin.com/in/your-linkedin-profile](https://www.linkedin.com/in/samruddhi-pansare-b34371328/)
-
-💻 GitHub: https://github.com/Samruddhipansare2211
+Srushti Pansare
 
 🛠 Skills
 
